@@ -6,3 +6,4 @@ build/
 *.db-journal
 coverage/
 .DS_Store
+event-ticket-booking-system.bundle
